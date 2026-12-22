@@ -1,6 +1,6 @@
 # Puerta corrediza automática
 
-Maqueta orientada a lugares con flujo constante de personas o acceso manos libres (como comercios, clínicas u oficinas). Al detectar proximidad a 20 cm o menos con un sensor ultrasónico, la puerta se desliza para abrirse y vuelve a cerrarse automáticamente tras unos segundos una vez despejada la entrada.
+El sensor ultrasónico detecta objetos a 20 cm o menos y activa el motor de la puerta. Cuando se despeja la entrada, la maqueta espera unos segundos antes de cerrarse.
 
 ## Demostración y recursos
 
