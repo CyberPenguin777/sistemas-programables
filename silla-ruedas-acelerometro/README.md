@@ -1,6 +1,6 @@
 # Silla de ruedas controlada por acelerómetro
 
-Prototipo a escala enfocado en accesibilidad para personas con movilidad reducida: en lugar de exigir fuerza para empujar manualmente las ruedas o sostener palancas rígidas, basta una ligera inclinación en una sola muñeca para dirigir el avance, la reversa y los giros.
+Una pulsera dirige la silla a escala. Al inclinar la muñeca, el usuario controla el sentido de marcha y los giros.
 
 La arquitectura separa la captura del gesto del control de potencia mediante **BLE (Bluetooth Low Energy)**:
 - **Pulsera transmisora (`transmisor/transmisor.ino`):** un **Arduino Nano 33 IoT** lee su acelerómetro integrado (`Arduino_LSM6DS3.h`) y envía el comando mediante su radio BLE integrado (`ArduinoBLE.h`) al servicio UART del HM-10 (`FFE0` / `FFE1`).
