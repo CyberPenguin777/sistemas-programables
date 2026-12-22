@@ -1,6 +1,6 @@
 # Acceso por tarjeta RFID
 
-Prototipo pensado para proteger el ingreso a un área restringida sin depender de llaves mecánicas fáciles de extraviar o duplicar. El sistema lee el identificador único (UID) de una tarjeta o llavero RFID: si está autorizado, emite un pitido largo, enciende el LED verde y abre la puerta durante tres segundos; si no coincide, alerta con tres pitidos cortos y el LED rojo.
+El lector compara el identificador de la tarjeta con los autorizados. Si coincide, la puerta se abre durante tres segundos y se ilumina el indicador verde. Una tarjeta desconocida activa la luz roja y tres pitidos cortos.
 
 ## Demostración
 
