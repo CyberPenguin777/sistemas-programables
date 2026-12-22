@@ -1,6 +1,6 @@
-# Carrito robótico (evasión de obstáculos y Bluetooth)
+# Carrito robótico con dos modos de control
 
-Plataforma móvil de dos ruedas motorizadas diseñada para aprender navegación robótica con hardware accesible. El chasis admite dos formas de operación con el mismo par de motores:
+El carrito de dos ruedas puede esquivar obstáculos por su cuenta o recibir órdenes desde un teléfono. Cada modo usa un programa distinto.
 
 - **`evasion-obstaculos/evasion-obstaculos.ino`:** código base para que el carrito esquive objetos de manera autónoma usando el sensor ultrasónico **HC-SR04** (coincide con el diagrama de conexiones y el modelo 3D).
 - **`control-bluetooth/control-bluetooth.ino`:** adaptación para dirigirlo manualmente desde el teléfono mediante un módulo Bluetooth **HC-06** a `9600` baudios.
